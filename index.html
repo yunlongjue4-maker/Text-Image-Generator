@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Text Image Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Text Image Generator</h1>
+
+    <div class="controls">
+      <label class="control-block">
+        <span>Adjust sample step (3 - 20)</span>
+        <input type="range" id="stepSlider" min="3" max="20" value="10">
+        <span id="stepValue">10</span>
+      </label>
+      
+      <label class="control-block">
+        <span>Upload an image</span>
+        <input type="file" id="imageUpload" accept="image/*" />
+      </label>
+
+      <label class="control-block">
+        <span>Type text to build the image</span>
+        <textarea
+          id="textInput"
+          placeholder="TYPE WORD HERE.EXP：I am not okay but it's fine..."
+          rows="3"
+        ></textarea>
+      </label>
+
+      <button id="generateBtn">Generate</button>
+      <p class="hint">
+        Tip: Longer text + simpler image ⇒ clearer result.
+      </p>
+    </div>
+
+    <div id="canvasContainer" class="canvas-wrapper">
+      <!--p5.js will attach the canvas here -->
+    </div>
+  </div>
+
+  <!--p5.js CDN-->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <!--sketch-->
+  <script src="sketch.js"></script>
+</body>
+</html>
